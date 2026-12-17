@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v9.0": {
-      "Hi7/1.0.8": {
+      "Hi7/3.2.5": {
         "dependencies": {
           "ChartKit.SkiaSharpView.WPF": "1.0.2309.233",
           "DPUruNet.SDK": "1.0.0",
@@ -1393,7 +1393,7 @@
     }
   },
   "libraries": {
-    "Hi7/1.0.8": {
+    "Hi7/3.2.5": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

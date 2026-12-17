@@ -1,0 +1,19 @@
+﻿# WebView2 runtime cache / user data
+*.exe.WebView2/
+EBWebView/
+
+# Debug symbols & XML docs
+*.pdb
+*.xml
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+logs/
+
+# Non-Windows / unused runtimes
+runtimes/linux-*/
+runtimes/osx*/
+runtimes/win-arm64/
+runtimes/win-x86/
